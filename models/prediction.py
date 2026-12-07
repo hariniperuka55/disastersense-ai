@@ -31,9 +31,10 @@ def build_dataset():
 
 def split_by_time(df):
     """Train on the past, calibrate on the middle, test on the 'future'."""
-    train = df[df.hour < 504]                       # days 1-21
-    calib = df[(df.hour >= 504) & (df.hour < 612)]  # days 22-25 (used in the next step)
-    test = df[df.hour >= 612]                       # days 26-30
+    last = df.hour.max() + 1
+    train = df[df.hour < 0.6 * last]                                # first 60% of days
+    calib = df[(df.hour >= 0.6 * last) & (df.hour < 0.8 * last)]    # next 20% (calibration)
+    test = df[df.hour >= 0.8 * last]                                # last 20% (test)
     return train, calib, test
 
 

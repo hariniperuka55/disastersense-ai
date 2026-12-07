@@ -28,9 +28,9 @@ zones = pd.DataFrame({
 zones.to_csv(OUT / "zones.csv", index=False)
 
 # ---------- 2. WEATHER + RIVER (hour by hour, 30 days) ----------
-HOURS = 24 * 30
+HOURS = 24 * 120
 city_rain = np.zeros(HOURS)
-for _ in range(8):                                   # 8 random storms
+for _ in range(32):                                   # 8 random storms
     start = rng.integers(0, HOURS - 30)
     length = rng.integers(6, 24)
     strength = rng.uniform(8, 25)
