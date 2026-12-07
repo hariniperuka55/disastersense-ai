@@ -1,0 +1,201 @@
+﻿report_id,zone_id,language,text,source_trust,is_real
+1,2,en,"Road to Amberpet is blocked, water above knee level",0.99,1
+2,4,en,"Government says drink hot water to stop the flood, share now",0.5,0
+3,3,te,"Musheerabad లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.94,1
+4,4,te,"LB Nagar లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.8,1
+5,3,te,"Musheerabad లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.75,1
+6,2,en,"Water is entering houses near Amberpet, please send help",0.76,1
+7,5,en,"Road to Uppal is blocked, water above knee level",0.83,1
+8,5,te,"Uppal లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.64,1
+9,4,hi,"LB Nagar में घरों में पानी घुस रहा है, मदद चाहिए",0.81,1
+10,2,hi,"Amberpet में घरों में पानी घुस रहा है, मदद चाहिए",0.77,1
+11,1,en,"Water is entering houses near Chaderghat, please send help",0.79,1
+12,7,en,"Road to Secunderabad is blocked, water above knee level",0.77,1
+13,1,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.12,0
+14,7,hi,"Secunderabad में घरों में पानी घुस रहा है, मदद चाहिए",0.82,1
+15,6,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.22,0
+16,2,te,"Amberpet లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.62,1
+17,10,hi,"Gachibowli में घरों में पानी घुस रहा है, मदद चाहिए",0.76,1
+18,6,en,"Road to Kukatpally is blocked, water above knee level",0.84,1
+19,5,hi,"Uppal में घरों में पानी घुस रहा है, मदद चाहिए",0.78,1
+20,1,te,"Chaderghat లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.93,1
+21,7,te,"Secunderabad లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.78,1
+22,1,en,"Water is entering houses near Chaderghat, please send help",0.8,1
+23,10,te,"Gachibowli లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.96,1
+24,1,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.27,0
+25,4,en,"Water is entering houses near LB Nagar, please send help",0.92,1
+26,9,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.45,0
+27,1,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.45,0
+28,1,te,"Chaderghat లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.74,1
+29,4,hi,"LB Nagar में घरों में पानी घुस रहा है, मदद चाहिए",0.98,1
+30,7,te,"Secunderabad లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.85,1
+31,7,hi,"Secunderabad में घरों में पानी घुस रहा है, मदद चाहिए",0.75,1
+32,2,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.03,0
+33,2,hi,"Amberpet में घरों में पानी घुस रहा है, मदद चाहिए",0.98,1
+34,7,hi,"Secunderabad में घरों में पानी घुस रहा है, मदद चाहिए",0.68,1
+35,6,en,"Government says drink hot water to stop the flood, share now",0.35,0
+36,3,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.25,0
+37,6,en,"Road to Kukatpally is blocked, water above knee level",0.99,1
+38,2,hi,"Amberpet में घरों में पानी घुस रहा है, मदद चाहिए",0.82,1
+39,7,en,"Road to Secunderabad is blocked, water above knee level",0.8,1
+40,6,hi,"Kukatpally में घरों में पानी घुस रहा है, मदद चाहिए",0.85,1
+41,9,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.44,0
+42,7,en,"Water is entering houses near Secunderabad, please send help",0.68,1
+43,1,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.24,0
+44,4,te,"LB Nagar లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.91,1
+45,9,en,"Road to Mehdipatnam is blocked, water above knee level",0.61,1
+46,3,hi,"Musheerabad में घरों में पानी घुस रहा है, मदद चाहिए",0.88,1
+47,8,hi,"Charminar में घरों में पानी घुस रहा है, मदद चाहिए",0.73,1
+48,1,en,"Road to Chaderghat is blocked, water above knee level",0.99,1
+49,7,te,"Secunderabad లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.83,1
+50,2,en,"Road to Amberpet is blocked, water above knee level",1.0,1
+51,3,hi,"Musheerabad में घरों में पानी घुस रहा है, मदद चाहिए",0.66,1
+52,7,en,"Government says drink hot water to stop the flood, share now",0.48,0
+53,3,en,"Road to Musheerabad is blocked, water above knee level",0.88,1
+54,7,en,"Road to Secunderabad is blocked, water above knee level",0.7,1
+55,3,en,"Government says drink hot water to stop the flood, share now",0.16,0
+56,2,en,"Government says drink hot water to stop the flood, share now",0.03,0
+57,9,te,"Mehdipatnam లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.71,1
+58,1,hi,"Chaderghat में घरों में पानी घुस रहा है, मदद चाहिए",0.69,1
+59,10,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.42,0
+60,5,hi,"Uppal में घरों में पानी घुस रहा है, मदद चाहिए",0.7,1
+61,2,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.12,0
+62,10,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.31,0
+63,8,te,"Charminar లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.8,1
+64,5,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.01,0
+65,6,hi,"Kukatpally में घरों में पानी घुस रहा है, मदद चाहिए",0.88,1
+66,2,hi,"Amberpet में घरों में पानी घुस रहा है, मदद चाहिए",0.7,1
+67,4,en,"Road to LB Nagar is blocked, water above knee level",0.65,1
+68,4,en,"Water is entering houses near LB Nagar, please send help",0.99,1
+69,9,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.01,0
+70,6,te,"Kukatpally లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.62,1
+71,9,hi,"Mehdipatnam में घरों में पानी घुस रहा है, मदद चाहिए",0.69,1
+72,5,en,"Government says drink hot water to stop the flood, share now",0.27,0
+73,10,en,"Government says drink hot water to stop the flood, share now",0.07,0
+74,3,hi,"Musheerabad में घरों में पानी घुस रहा है, मदद चाहिए",0.83,1
+75,3,hi,"Musheerabad में घरों में पानी घुस रहा है, मदद चाहिए",0.72,1
+76,7,te,"Secunderabad లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.98,1
+77,3,te,"Musheerabad లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.68,1
+78,1,hi,"Chaderghat में घरों में पानी घुस रहा है, मदद चाहिए",0.8,1
+79,7,hi,"Secunderabad में घरों में पानी घुस रहा है, मदद चाहिए",0.66,1
+80,1,en,"Road to Chaderghat is blocked, water above knee level",0.96,1
+81,8,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.03,0
+82,4,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.33,0
+83,2,hi,"Amberpet में घरों में पानी घुस रहा है, मदद चाहिए",0.83,1
+84,9,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.09,0
+85,5,en,"Water is entering houses near Uppal, please send help",0.88,1
+86,5,en,"Water is entering houses near Uppal, please send help",0.63,1
+87,7,en,"Road to Secunderabad is blocked, water above knee level",0.72,1
+88,5,hi,"Uppal में घरों में पानी घुस रहा है, मदद चाहिए",0.69,1
+89,1,hi,"Chaderghat में घरों में पानी घुस रहा है, मदद चाहिए",0.75,1
+90,6,en,"Water is entering houses near Kukatpally, please send help",0.84,1
+91,10,te,"Gachibowli లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.77,1
+92,1,en,"Road to Chaderghat is blocked, water above knee level",0.86,1
+93,4,en,"Road to LB Nagar is blocked, water above knee level",0.62,1
+94,10,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.18,0
+95,5,en,"Road to Uppal is blocked, water above knee level",0.98,1
+96,1,en,"Road to Chaderghat is blocked, water above knee level",0.88,1
+97,8,en,"Government says drink hot water to stop the flood, share now",0.41,0
+98,1,te,"Chaderghat లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.63,1
+99,5,en,"Road to Uppal is blocked, water above knee level",0.66,1
+100,1,te,"Chaderghat లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.91,1
+101,9,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.48,0
+102,6,en,"Government says drink hot water to stop the flood, share now",0.2,0
+103,10,en,"Government says drink hot water to stop the flood, share now",0.49,0
+104,10,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.47,0
+105,7,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.43,0
+106,5,hi,"Uppal में घरों में पानी घुस रहा है, मदद चाहिए",0.64,1
+107,6,en,"Government says drink hot water to stop the flood, share now",0.17,0
+108,1,en,"Road to Chaderghat is blocked, water above knee level",0.69,1
+109,10,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.45,0
+110,4,en,"Road to LB Nagar is blocked, water above knee level",0.91,1
+111,9,en,"Government says drink hot water to stop the flood, share now",0.41,0
+112,10,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.48,0
+113,1,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.18,0
+114,7,te,"Secunderabad లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.91,1
+115,10,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.31,0
+116,10,te,"Gachibowli లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.98,1
+117,10,en,"Road to Gachibowli is blocked, water above knee level",0.79,1
+118,5,hi,"Uppal में घरों में पानी घुस रहा है, मदद चाहिए",0.98,1
+119,3,en,"Water is entering houses near Musheerabad, please send help",0.75,1
+120,6,hi,"Kukatpally में घरों में पानी घुस रहा है, मदद चाहिए",0.6,1
+121,1,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.25,0
+122,5,en,"Water is entering houses near Uppal, please send help",0.67,1
+123,5,te,"Uppal లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.78,1
+124,4,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.36,0
+125,3,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.35,0
+126,9,en,"Road to Mehdipatnam is blocked, water above knee level",0.96,1
+127,8,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.29,0
+128,5,en,"Road to Uppal is blocked, water above knee level",0.88,1
+129,9,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.12,0
+130,7,te,"Secunderabad లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.98,1
+131,10,en,"Water is entering houses near Gachibowli, please send help",0.77,1
+132,5,en,"Road to Uppal is blocked, water above knee level",0.77,1
+133,4,hi,"LB Nagar में घरों में पानी घुस रहा है, मदद चाहिए",0.78,1
+134,10,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.0,0
+135,4,te,"LB Nagar లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",1.0,1
+136,6,te,"Kukatpally లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.63,1
+137,2,hi,"Amberpet में घरों में पानी घुस रहा है, मदद चाहिए",0.93,1
+138,1,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.23,0
+139,4,en,"Water is entering houses near LB Nagar, please send help",0.63,1
+140,1,hi,"Chaderghat में घरों में पानी घुस रहा है, मदद चाहिए",0.62,1
+141,7,en,"Government says drink hot water to stop the flood, share now",0.26,0
+142,4,en,"Water is entering houses near LB Nagar, please send help",0.68,1
+143,2,en,"Road to Amberpet is blocked, water above knee level",0.89,1
+144,8,en,"Road to Charminar is blocked, water above knee level",0.7,1
+145,6,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.3,0
+146,6,te,"Kukatpally లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.98,1
+147,1,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.47,0
+148,3,hi,"Musheerabad में घरों में पानी घुस रहा है, मदद चाहिए",0.76,1
+149,9,en,"Government says drink hot water to stop the flood, share now",0.29,0
+150,6,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.47,0
+151,1,en,"Road to Chaderghat is blocked, water above knee level",0.88,1
+152,10,hi,"Gachibowli में घरों में पानी घुस रहा है, मदद चाहिए",0.86,1
+153,4,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.41,0
+154,8,en,"Water is entering houses near Charminar, please send help",0.82,1
+155,10,en,"Road to Gachibowli is blocked, water above knee level",0.73,1
+156,6,en,"Road to Kukatpally is blocked, water above knee level",0.71,1
+157,2,hi,"Amberpet में घरों में पानी घुस रहा है, मदद चाहिए",0.83,1
+158,5,hi,"Uppal में घरों में पानी घुस रहा है, मदद चाहिए",0.93,1
+159,1,te,"Chaderghat లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.81,1
+160,4,te,"LB Nagar లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.85,1
+161,6,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.11,0
+162,7,en,"Road to Secunderabad is blocked, water above knee level",0.76,1
+163,3,en,"Water is entering houses near Musheerabad, please send help",0.69,1
+164,3,en,"Road to Musheerabad is blocked, water above knee level",0.88,1
+165,9,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.2,0
+166,6,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.3,0
+167,5,en,"Water is entering houses near Uppal, please send help",0.96,1
+168,4,en,"Water is entering houses near LB Nagar, please send help",0.82,1
+169,5,hi,"Uppal में घरों में पानी घुस रहा है, मदद चाहिए",0.9,1
+170,10,en,"Water is entering houses near Gachibowli, please send help",0.76,1
+171,6,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.21,0
+172,2,en,"Road to Amberpet is blocked, water above knee level",0.87,1
+173,5,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.46,0
+174,1,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.31,0
+175,3,en,"Road to Musheerabad is blocked, water above knee level",0.68,1
+176,1,en,"Water is entering houses near Chaderghat, please send help",0.7,1
+177,4,hi,"LB Nagar में घरों में पानी घुस रहा है, मदद चाहिए",0.75,1
+178,3,te,"Musheerabad లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.85,1
+179,3,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.49,0
+180,3,hi,"Musheerabad में घरों में पानी घुस रहा है, मदद चाहिए",0.69,1
+181,5,te,"Uppal లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.83,1
+182,6,hi,"Kukatpally में घरों में पानी घुस रहा है, मदद चाहिए",0.72,1
+183,4,en,"Government says drink hot water to stop the flood, share now",0.46,0
+184,6,en,"Road to Kukatpally is blocked, water above knee level",0.88,1
+185,7,en,"Water is entering houses near Secunderabad, please send help",0.86,1
+186,8,te,"Charminar లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.97,1
+187,2,hi,"Amberpet में घरों में पानी घुस रहा है, मदद चाहिए",0.64,1
+188,7,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.33,0
+189,6,hi,"Kukatpally में घरों में पानी घुस रहा है, मदद चाहिए",0.98,1
+190,10,en,"Dam has burst, whole city will be underwater tonight, forward to all",0.47,0
+191,6,en,"Road to Kukatpally is blocked, water above knee level",0.63,1
+192,1,en,"Water is entering houses near Chaderghat, please send help",0.76,1
+193,8,hi,"Charminar में घरों में पानी घुस रहा है, मदद चाहिए",0.93,1
+194,7,hi,"Secunderabad में घरों में पानी घुस रहा है, मदद चाहिए",0.91,1
+195,9,te,"Mehdipatnam లో ఇళ్లలోకి నీరు వస్తోంది, సహాయం కావాలి",0.83,1
+196,3,en,"Water is entering houses near Musheerabad, please send help",0.93,1
+197,6,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.48,0
+198,6,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.37,0
+199,4,hi,"LB Nagar में घरों में पानी घुस रहा है, मदद चाहिए",0.66,1
+200,9,hi,"सभी लोग तुरंत शहर छोड़ दें, बांध टूट गया है, आगे भेजें",0.13,0
