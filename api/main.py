@@ -17,6 +17,8 @@ from pydantic import BaseModel, Field
 
 from agents.alert_verify import MODEL_FILE as ALERT_MODEL, verify_report
 from agents.comms import send_alert
+from agents.explain import explain, llm_status
+from agents.network import is_online
 from decision.snapshot import city_snapshot
 from models.prediction import DATA, build_dataset, split_by_time
 from orchestrator.graph import build_graph
@@ -234,3 +236,23 @@ def resources():
                          lat=boats.base_zone_id.map(zones["lat"]),
                          lon=boats.base_zone_id.map(zones["lon"]))
     return {"shelters": records(shelters), "boats": records(boats)}
+
+
+@app.get("/status")
+def status():
+    """Are we online, and which AI writer is available?"""
+    return {"online": is_online(), "llm": llm_status()}
+
+
+@app.post("/explain/{run_id}")
+def explain_run(run_id: int):
+    """Writes a plain-language briefing for one run (cloud, Ollama, or built-in template)."""
+    with db() as con:
+        row = con.execute("SELECT summary FROM runs WHERE id = ?", (run_id,)).fetchone()
+    if row is None:
+        raise HTTPException(404, "run not found")
+    summary = json.loads(row[0])
+    summary["briefing"] = explain(summary)          # may take a few seconds
+    with db() as con:
+        con.execute("UPDATE runs SET summary = ? WHERE id = ?", (json.dumps(summary), run_id))
+    return summary["briefing"]

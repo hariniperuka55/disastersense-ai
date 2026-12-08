@@ -10,6 +10,7 @@ import pandas as pd
 import requests
 from dotenv import load_dotenv
 
+from agents.network import is_online
 from agents.routing import BLOCK_ABOVE, build_road_graph, nearest_safe_shelter
 from decision.snapshot import city_snapshot
 from models.prediction import DATA
@@ -102,6 +103,8 @@ def send_whatsapp(text):
 
 def send_alert(text):
     """Sends the message on every channel and reports what happened on each."""
+    if not is_online():
+        return "FAILED (offline - alert not sent, use phone or radio)"
     return f"Telegram: {send_telegram(text)} | WhatsApp: {send_whatsapp(text)}"
 
 

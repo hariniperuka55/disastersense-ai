@@ -3,6 +3,7 @@ import { CircleMarker, MapContainer, Marker, Polyline, Popup, TileLayer } from "
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 import "./App.css";
+import { BriefingCard, StatusChip } from "./Extras";
 
 const API = "http://127.0.0.1:8000";
 const COLORS = { Monitor: "#2e9e5b", Alert: "#e0b100", "Pre-position": "#ee8a1c", Evacuate: "#d6322d" };
@@ -123,6 +124,7 @@ export default function App() {
     <div className="app">
       <div className="topbar">
         <h1>DisasterSense AI</h1>
+                <StatusChip />
         {range && slider != null && (
           <div className="hour">
             Time (hour {slider}):
@@ -198,6 +200,7 @@ export default function App() {
                   {approval.sent.map((s, i) => <li key={i}>{s.zone}: {s.status}</li>)}
                 </ul>
               )}
+                            <BriefingCard runId={result.run_id} />
               <details style={{ marginTop: 8 }}>
                 <summary>What the system did</summary>
                 <ul>{result.log.map((l, i) => <li key={i}>{l}</li>)}</ul>
