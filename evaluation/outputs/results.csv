@@ -1,0 +1,39 @@
+﻿section,metric,value,what it means
+Prediction,ROC-AUC,0.993,How well flood hours are separated from safe hours (1 = perfect)
+Prediction,PR-AUC,0.956,"Same, but focused on the rare flood hours"
+Prediction,Recall at 0.5,0.878,Share of real flood hours that were caught
+Prediction,Precision at 0.5,0.874,Share of flood warnings that were real
+Prediction,F1 at 0.5,0.876,Balance of the two above
+Prediction,Brier BEFORE calibration,0.0187,"Probability error, lower is better"
+Prediction,Brier AFTER calibration,0.0197,"If this is not lower, calibration did not help on this data"
+Prediction,Simple rule ROC-AUC (river level only),0.949,"A one-number rule, for comparison"
+Prediction,Simple rule recall,0.645,"Same rule, flood hours caught"
+Prediction,ROC-AUC without river-level clues,0.968,Rain and ground height only. Shows how much the river level carries
+Cost (clean data),DisasterSense cost rule,29760.0,"Total cost over the test period, lower is better"
+Cost (clean data),Best simple rule (Evacuate above 0.35),31370.0,"Total cost over the test period, lower is better"
+Cost (clean data),Always Monitor (do nothing),60800.0,"Total cost over the test period, lower is better"
+Cost (clean data),Always Evacuate,178880.0,"Total cost over the test period, lower is better"
+Cost (clean data),Cost vs best simple rule,-5.1%,Negative = our rule is cheaper
+Decision,Flood hours where the system took action (Alert or higher),96.7%,This is the 'recall' that matters: did we react when a flood was coming?
+Decision,Flood hours where the system said Evacuate,78.6%,
+Decision,Safe hours where the system still took action,6.3%,False-alarm share. Lower is better
+Cost sensitivity,True flood loss = 50,-8.5% vs best simple rule,We still decide as if the loss were 100
+Cost sensitivity,True flood loss = 100,-5.1% vs best simple rule,We still decide as if the loss were 100
+Cost sensitivity,True flood loss = 200,-0.8% vs best simple rule,We still decide as if the loss were 100
+Stress test,Sensor noise 0 x,cost rule 29760 | simple rule 31370 | do nothing 60800,ROC-AUC falls to 0.99. Average of 5 random noise runs
+Stress test,Sensor noise 0.5 x,cost rule 39394 | simple rule 41846 | do nothing 60800,ROC-AUC falls to 0.96. Average of 5 random noise runs
+Stress test,Sensor noise 1.0 x,cost rule 53412 | simple rule 56702 | do nothing 60800,ROC-AUC falls to 0.89. Average of 5 random noise runs
+Stress test,Sensor noise 1.5 x,cost rule 67328 | simple rule 70856 | do nothing 60800,ROC-AUC falls to 0.82. Average of 5 random noise runs
+Stress test,Sensor noise 2.0 x,cost rule 77563 | simple rule 80990 | do nothing 60800,ROC-AUC falls to 0.77. Average of 5 random noise runs
+Alert filter,Accuracy on 16 new hand-made messages,75%,"Wording only (sender trust left out). Small test, indicative only"
+Alert filter,Fake messages caught,50%,Out of 8 fake messages. This is the weak spot
+Alert filter,Real messages accepted,100%,Out of 8 real messages
+Alert filter,"Accuracy, English",75%,8 messages
+Alert filter,"Accuracy, Telugu",50%,4 messages
+Alert filter,"Accuracy, Hindi",100%,4 messages
+Whole system,Hours tested,24,Evenly spread hours from the test period
+Whole system,Hours with at least one evacuation,6,
+Whole system,Shelter coverage in those hours,20%,People placed / people who need a bed
+Whole system,Volunteer tasks filled,89%,Tasks with a matching volunteer
+Whole system,Median time to produce a full plan,0.3 s,"Prediction to alerts, on this laptop. A manual baseline was NOT measured"
+Whole system,Slowest plan,0.7 s,

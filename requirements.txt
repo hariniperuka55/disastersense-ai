@@ -9,3 +9,4 @@ networkx
 ortools
 requests
 langgraph
+matplotlib
