@@ -5,3 +5,8 @@ numpy
 scikit-learn
 xgboost
 python-dotenv
+networkx
+ortools
+requests
+langgraph
+matplotlib

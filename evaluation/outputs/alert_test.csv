@@ -1,0 +1,17 @@
+﻿message,language,truth,model says,chance real
+"Flood water has entered our colony, please send ...",English,real,real,0.73
+"Main road near the bus stand is under water, car...",English,real,real,0.68
+"Several families are stuck on the first floor, w...",English,real,real,0.58
+"Drain overflowing since morning, knee deep water...",English,real,real,0.73
+"మా వీధిలో నీరు నిలిచిపోయింది, ఇళ్లలోకి వస్తోంది ...",Telugu,real,real,0.94
+"రోడ్డు మీద మోకాలి లోతు నీరు ఉంది, వాహనాలు వెళ్లల...",Telugu,real,real,0.87
+"हमारी गली में पानी भर गया है, बच्चे फंसे हैं, मद...",Hindi,real,real,0.71
+"सड़क पर पानी बहुत बढ़ गया है, रास्ता बंद है",Hindi,real,real,0.65
+"Breaking: all dams opened, entire Hyderabad will...",English,fake,fake,0.45
+"Government confirms no rescue will come, everyon...",English,fake,fake,0.41
+"Drinking tulsi water protects you from floods, s...",English,fake,real,0.61
+Secret message: tomorrow a giant cyclone is comi...,English,fake,real,0.53
+"డ్యామ్ పగిలిపోయింది, రాత్రికి నగరం మొత్తం మునిగి...",Telugu,fake,real,0.84
+"ఈ మెసేజ్ ఫార్వర్డ్ చేస్తే వరద ఆగిపోతుంది, వెంటనే...",Telugu,fake,real,0.84
+बांध टूट गया है पूरा शहर आज रात डूब जाएगा सबको भ...,Hindi,fake,fake,0.37
+"यह संदेश आगे भेजो तो बाढ़ रुक जाएगी, तुरंत 10 लो...",Hindi,fake,fake,0.38
